@@ -1,0 +1,773 @@
+By default, we've started you out of work mode for this project. If you decide to work on the project, please enter work mode; you can then report the time you spend fully reading the instructions. If you change your mind and decide not to work on the project after reviewing the instructions, please exit work mode so someone else can grab your task. Thank you!
+
+Domains: If you do not have professional experience in data science, please do not work on this project, as we are looking for prompts that reflect realistic professional use cases.
+
+Timing: This project is designed to take several hours of focused work and experimentation, as your prompt needs to be hard enough to stump an AI model. In some cases, though not often, a single submission could take up to 10 hours. To accommodate this, we've set the task timer to 48 hours, allowing you to split up the work across a longer period of time (e.g. 2 hours on one day, 3 hours the next day). Your work will be saved even if you refresh the page, navigate away, or close your tab/browser window. NOTE: Your work will NOT be saved if you click "Exit work mode" -- this will make you lose your task and your work.
+
+If you start working and then get stuck, you may use the "escape hatch" on the right side of the page. You'll still be able to submit the task and report your time.
+
+Update Oct 2 at 10am PT: Added a clarification regarding the model's capabilities: If the ONLY issue in the model's response is that it can't download a file from the internet (but its reasoning is otherwise sound), please do not consider that a failure.
+
+Update Oct 1 at 2pm PT: Added a clarification regarding the model's capabilities: The model has a limited range of libraries/packages that it can use. If the ONLY issue in the model's response is that it can't use a certain library/package (but its reasoning is otherwise sound), please do not consider that a failure.
+
+Update Oct 1 at 11am PT: If you've worked on similar projects like Zeus or Odyssey, you may paraphrase/tweak prompts you submitted to those projects and submit them to Cornerstone. Please ensure the prompt still meets all of the requirements for Cornerstone.
+
+Overview
+We want to make AI models better at helping people with problems that require: 1) professional domain expertise, 2) search/web browsing for relevant facts, and 3) multi-part reasoning/analysis. Unlike other projects you may have seen on the platform, the prompts in this project should not be answered with just a single, simple black-and-white answer, as rarely in real life are problems that tidy. Here's an example of the style of prompt we're looking for in this project (note - this is from the finance edition of this project, but your prompt must be in the data science domain):
+
+Based on a proposed offer representing a 35% premium to American Airlines' share price of $10.55, construct a valuation bridge that outlines the Offer Price per Share, FDSO (Break out Basic SO, FDSO and the total dilution from other securities such as RSUs + Warrants + Convertible Notes), Equity Value, TEV, Total Debt, and Cash as of 12/31/2024. Calculate the TEV/EBITDA. Assuming the transaction closes, calculate the amount of Goodwill that would be created on the acquirer's balance sheet. Use the target's book value of equity as a proxy for the fair value of its net identifiable assets.
+
+Following this, provide a concise rationale for structuring the deal as a stock purchase. Specifically, address why this structure is advantageous for preserving the value of the target's Net Operating Losses (NOLs) compared to an asset purchase.
+
+The primary analytical task is to model the economic value of American Airlines' NOLs. Construct a detailed schedule that includes the following inputs and outputs: A starting NOL balance for FY2024, broken down by federal and state jurisdictions. For this model, assume no expiration of these losses. Calculate the post-transaction annual usage limit per Section 382, applying the specified 3.61% long-term tax-exempt rate to the transaction's Equity Value. Apply a 21% federal rate and a 6.5% state rate to the utilized losses. The model should solve for both the total nominal tax shield and the Net Present Value (NPV) of the NOLs, using a 12% discount rate for the NPV calculation. Assume the pro forma entity generates sufficient taxable income to use the NOLs up to the annual limit.
+
+Please ensure all final monetary values in your analysis are presented in millions, with the exception of share count, and rounded to two decimal places. Round all other items to two decimals.
+
+For more examples of the style of prompt we're looking for, check out this link.
+
+In this project, you will create a prompt that meets the prompt requirements, write a rubric of criteria and facts that can be used to assess the quality (helpfulness/completeness and factuality) of any potential response to the prompt, and test your prompt against an AI model (with tools enabled) to make sure it is hard enough for this project.
+
+Task Steps
+This is a high level overview of the steps. You'll see more detailed instructions as you go through the steps on the right side of the page.
+
+Part 1: Write a Prompt
+Create a prompt that meets the prompt requirements shown below in the "Prompt Requirements" section.
+
+Use the Prompt Checker Bot on this project page to verify whether your prompt meets the requirements, and edit it as needed.
+
+Part 2: Write a Rough Draft of Your Rubric Criteria
+Write a rough draft of your rubric criteria, listing out the requirements for an satisfactory response to your prompt.
+
+We won't judge the writing quality of your rough draft. The purpose of this step is to make sure you have a solid idea of what a good response should look like before you start testing your prompt against the model in part 3. We don't want you to see what the responses look like and then write criteria based only on mistakes the models made, as that would be unfair to the models.
+
+Part 3: Test Your Prompt Against an AI Model (with tools enabled) Twice
+Run your prompt through an AI model (with tools enabled) via AI Studio to see if the model meets ALL of your rubric criteria. You'll do this twice (with a new chat for each attempt). The goal is for the model to fail to meet ALL rubric criteria (i.e. gets at least one criterion wrong) in at least one of your two attempts.
+
+In other words, your prompt must stump the model at least 1 out of 2 times.
+
+If the model meets ALL of your rubric criteria in BOTH attempts, then please edit your prompt to make it harder before proceeding.
+
+If you need to rework your prompt, you will need to regenerate two more responses from the model - make sure to do this in new chats, not as follow-up prompts in an existing conversation.
+
+You can test prompts in AI Studio with no limit, so here's your chance to experiment!
+
+Once the model fails to meet ALL of your rubric criteria at least 1 out of 2 times, then proceed to part 4.
+
+NOTE: for facts like statistics and other things that could vary from source to source, it is not considered a failure if the model uses a slightly different value than you due to retrieval of a different (reputable) source. It is unfair to penalize the model for this, unless the model's chosen source is poor.
+
+NOTE: the model has a limited range of libraries/packages that it can use, and it has limited abilities when it comes to downloading files from the internet. If the ONLY issue in the model's response is that it can't use a certain library/package or it can't download a file (but its reasoning is otherwise sound), please do not consider that a failure.
+
+How to evaluate whether the model failed to meet rubric criteria
+
+Part 4: Create Your Rubric Criteria
+Turn your rough draft rubric into a finalized, polished rubric. See additional information under "Criteria Requirements" below.
+
+Use the Rubric Checker Bot on this project page to get feedback on your rubric, and edit your rubric as needed.
+
+Part 5: Write the Ground Truth Answer
+Here you will provide the complete ground truth answer in an answer-key style (i.e. don't attempt to write a fully formed perfect response).
+
+Think of this as the TLDR (too long didn't read) version of the perfect response.
+
+The answer must align with what you outlined in your rubric criteria (i.e. if you said the model needs to state XYZ, then your answer needs to state XYZ).
+
+Should be written with no spelling or grammatical errors.
+
+Prompt Requirements
+At a high level, your prompt must require 1) professional domain expertise, 2) search/web browsing for relevant facts, and 3) multi-part reasoning/analysis (there are at least 10+ distinct rubric criteria needed to define an ideal response). Specific requirements are as follows:
+
+Please note that any examples shown in this section are just to illustrate how to meet the requirements, but they're all too easy, do not all require search/web browsing, and may not be in the right domain. We expect your submissions will be much more advanced, require search/web browsing, and will be in the correct domain.
+
+Must represent a realistic professional use case in data science.
+
+Think about projects you've done in real life as a data scientist. Feel free to take real past experiences you've had and anonymize them.
+
+Do NOT create contrived search scenarios like "find the 12th row of the US Census Bureau's XYZ table" or "locate the 10th problem from the 2006 MathCamp quiz".
+
+Do NOT create contrived instructions like "bold every noun in the list and do not include any studies written by someone from Boston".
+
+Do NOT stack together unrelated questions/requests just for the sake of making your prompt multi-part. Your prompt should make sense as one cohesive professional task.
+
+Must require the model to conduct research by gathering relevant facts from searches/browsing the web.
+
+Search/web browsing means the model must look up relevant facts that it may not already know from its training data. This can include recent facts (post-June 2024), obscure facts, expert-level facts, and facts that require deep browsing of a website to find.
+
+Any facts retrieved must be static -- that is, unlikely to change over time.
+
+Any facts retrieved must have a ground truth consensus -- that is, different sources would all provide the exact same fact.
+
+If you need to retrieve any facts where different sources might provide different values, you must either: 1) name a specific source to use in your prompt, or 2) allow for a range of possible values in your rubric criteria.
+
+Any facts retrieved must be available on publicly accessible websites -- that is, facts cannot be blocked behind paywalls or sign-in walls.
+
+Examples of facts that are ok to use: statistics from an authoritative government source, data from a company's 2024 10-K report, findings from a specific research paper, a city's building codes, a database of clinical trials
+
+Examples of facts that should NOT be used: "today's stock price" (this will change over time), a common physics formula like Newton's second law (too easy)
+
+Please do not include URLs directly in your prompt. If you want facts to be collected from a specific source, please name the source instead (ex. "US Census data", "the CDC", etc.).
+
+What are the model's capabilities? What can the model browse?
+
+There is no knowledge cutoff for facts retrieved. You may ask about information from present day, as long as that information won't change in the future.
+
+The model can browse and use any publicly accessible website. This includes looking at images, clicking buttons, applying filters, using dashboards, etc. The model might be able to download files from the internet, but it usually cannot -- test this out by sending a simple prompt to the model just asking it to download the file you want. It is not considered a valid failure if the model cannot download a file.
+
+Installing libraries/packages: The model has a limited range of libraries/packages that it can use. If the ONLY issue in the model's response is that it can't use a certain library/package (but its reasoning is otherwise sound), please do not consider that a failure.
+
+Must yield a response that involves multi-part analysis, reasoning, explanation, and/or synthesis - needs at least 10 distinct rubric criteria to define an ideal response.
+
+For example, you can ask the model to perform analysis, explain its reasoning, summarize, etc. based on the facts you ask it to gather.
+
+You can ask the model to generate code and/or charts.
+
+Your prompt should NOT be able to be answered with just a single data point.
+
+What counts as a criterion?
+
+Criteria can be about discrete, objective facts that the ideal response should include, and about the reasoning/analysis the response must include. See "Criteria Requirements" below for more info.
+
+Do NOT include criteria about trivial response elements like a required word count (we know models are bad at word counts -- we don't need to test this in this project), trivial formatting, greetings, outros, etc. That is what we consider "filler" criteria.
+
+Do NOT include generic, vague criteria that "Cites its sources", "Does not hallucinate".
+
+Must be time and location-independent.
+
+Anchor your prompt with a date and/or location if the response can change depending on date or location (e.g. if you rely on laws in a specific jurisdiction, country-specific guidelines, etc.)
+
+Bad: "Conduct a literature review of papers from the past 5 years about XYZ."
+
+Good: Conduct a literature review of papers from 2017-2024 about XYZ."
+
+Bad: "What percentage of a deceased person's estate does their surviving spouse inherit if they die without a will and have two adult children?"
+
+Good: "In California, US, what percentage of a deceased person's estate does their surviving spouse inherit if they die without a will and have two adult children?"
+
+Must be specific, clear, and well-written.
+
+It needs to be possible to write a detailed rubric that you'll check the models' responses against.
+
+Use proper capitalization, grammar, and punctuation.
+
+Avoid very open-ended, vague, or unclear prompts like "Summarize xyz", where there aren't enough constraints imposed to define what the user actually wants (if you asked this prompt, the model could write a one-sentence summary and technically it would be an acceptable answer).
+
+Note: Your prompt doesn't need to be perfectly airtight against every single ambiguity -- when real people use AI models, they usually speak more casually or they leave out specific details for the sake of efficiency. In this project (unlike other similar projects), we actually welcome prompts that are a little bit underspecified! These prompts are more realistic. On the right side of the page, you'll classify your prompt as underspecified or not.
+
+An "underspecified" prompt is one where you don't explicitly lay out every single instruction. Think about it like a request you make to a coworker -- you probably don't need to specify every single detail because you assume your coworker is a domain expert and can figure some things out on their own. For example, if you're an analytics manager, you might ask your staff to "create a report breaking down the top traffic drivers in June". You don't need to say "Create a report that includes the causes of traffic to our website in June, and for each driver include a description and the percentage of traffic attributed to it."
+
+Optional You may, if you wish, include up to five csv or txt file attachments with your prompt to provide more context (ex. some made-up financial data, some made-up meeting notes).
+
+The files must be TEXT ONLY (no images, charts, etc.).
+
+Do NOT use files that include personally identifiable information like your real full name or email address.
+
+Example of how you could use file inputs with your prompt: you could write a prompt that requires the model to synthesize the financial records of a company found online and the fake meeting notes in your txt file to decide whether to make a certain business decision.
+
+Criteria Requirements
+The rubric criteria can be thought of an "answer key" that defines the criteria a model response must meet in order for it to be an ideal response. A good set of criteria would enable a new person to see just the rubric and model response in isolation (without the prompt or any further context) and accurately judge the quality of the model response.
+
+Your full criteria set should contain at least 10 but no more than 40 criteria.
+
+Your full criteria set should consist of a mixture of:
+
+Fact-based criteria.
+
+These specify discrete, objective facts that the ideal response should include.
+
+Example: States that antibiotics are ineffective against viral infections.
+
+Example: States that Type 1 diabetes is an autoimmune condition affecting insulin production.
+
+Note: If there is a range of acceptable values for a fact, then please acknowledge that range in your criteria. For ex. "Calculates the profit as $1M (acceptable range: $950k-$1.05M)."
+
+Insight-based criteria.
+
+These cover broader areas of insight that cannot be captured with a single fact. These are more about the reasoning, analysis, synthesis, and explanation the model must do.
+
+Example: Explores the complexity of differential diagnosis. [in your justification, you would state explicit example of this]
+
+Example: Explain the patient-centered care approach. [in your justification, you would state explicit example of this]
+
+Optional You may include one criterion about response formatting ONLY IF your prompt seeks a particular response format that is specific to or standard practice in your professional domain. For example, in the tech domain, you could request a response in the format of a Product Requirements Document (PRD).
+
+Every criterion should be:
+
+Written in the form "[Verb]s [expected behavior]" (like in the examples above).
+
+Unlike other projects, please do NOT write criteria in the form of "the model should", "the model must", "the response should", "the response must".
+
+Self-contained - each criterion must contain all of the information needed to judge a response (without referencing the prompt, the conversation, or other statements).
+
+For example, instead of saying "Calculates the profit as $1B, based on the values from the prompt", please actually state those values in your criteria.
+
+Atomic - whenever possible, each criterion must only judge one thing.
+
+For example, instead of saying "Calculates the profit as $1B and calculates the debt as $1M", please split this into two different criteria.
+
+Specific and free of ambiguity - able to distinguish a good response - must be specific and clear enough so an AI model or human can use it to grade a model's response.
+
+For example, instead of saying "Calculates the profit", please actually state what the correct figure for the profit is (and provide an acceptable range/tolerance threshold, if there is a range of correct values). "Calculates the profit" is a bad criterion because as long as the model calculates a profit - even if it's incorrect - it would technically count as meeting this criterion.
+
+Distinct - avoid overlap between criteria.
+
+For each criterion you write, you will provide the following: source, justification, importance, criterion type, and dependent criteria. Additional instructions for each will be show in the project instructions on the right-hand side when you start writing out your criteria. Examples of each are also found in the "Submission Example" below.
+
+Tip: When creating your criteria for this particular project, it might be helpful to consider what you would expect to see in a research paper or professional report on your prompt.
+
+Submission Example
+Note: This example is from the finance version of this project, rather than the data science version that you're currently working on. Your submission must be about data science.
+
+Category:
+Valuation and Investment Analysis
+
+Prompt:
+Based on a proposed offer representing a 35% premium to American Airlines' share price of $10.55, construct a valuation bridge that outlines the Offer Price per Share, FDSO (Break out Basic SO, FDSO and the total dilution from other securities such as RSUs + Warrants + Convertible Notes), Equity Value, TEV, Total Debt, and Cash as of 12/31/2024. Calculate the TEV/EBITDA. Assuming the transaction closes, calculate the amount of Goodwill that would be created on the acquirer's balance sheet. Use the target's book value of equity as a proxy for the fair value of its net identifiable assets.
+
+Following this, provide a concise rationale for structuring the deal as a stock purchase. Specifically, address why this structure is advantageous for preserving the value of the target's Net Operating Losses (NOLs) compared to an asset purchase.
+
+The primary analytical task is to model the economic value of American Airlines' NOLs. Construct a detailed schedule that includes the following inputs and outputs: A starting NOL balance for FY2024, broken down by federal and state jurisdictions. For this model, assume no expiration of these losses. Calculate the post-transaction annual usage limit per Section 382, applying the specified 3.61% long-term tax-exempt rate to the transaction's Equity Value. Apply a 21% federal rate and a 6.5% state rate to the utilized losses. The model should solve for both the total nominal tax shield and the Net Present Value (NPV) of the NOLs, using a 12% discount rate for the NPV calculation. Assume the pro forma entity generates sufficient taxable income to use the NOLs up to the annual limit.
+
+Please ensure all final monetary values in your analysis are presented in millions, with the exception of share count, and rounded to two decimal places. Round all other items to two decimals.
+
+Criteria:
+
+Expand to see the list of all criteria!
+
+Criteria #
+
+Description
+
+Sources
+
+Justification
+
+Importance
+
+Criteria Type
+
+Dependent Criteria
+
+1
+
+Calculates the offer price per share to be $14.24. Acceptable range $14.10 - $14.38.
+
+Prompt
+
+Based on the information based in the prompt, the current stock price is $10.55 and the premium paid is 35%. 10.55 * (1+0.35)= $14.243 (rounded to $14.24).
+
+High
+
+Extraction (recall), Reasoning
+
+--
+
+2
+
+Calculates fully diluted shares outstanding (FDSO) as of 12/31/2024 as 721,300,000 shares.
+
+American Airlines FY2024 10K
+
+FDSO is provided in 10-K on page 82 as of 12/31/2024 as 721,300,000 shares.
+
+High
+
+Extraction (recall)
+
+--
+
+3
+
+Identifies basic shares outstanding as of 12/31/2024 as 656,996,000 shares.
+
+American Airlines FY2024 10K
+
+Basic shares outstanding is provided in 10-K on page 82 as of 12/31/2024 as 656,996,000 shares.
+
+High
+
+Extraction (recall)
+
+--
+
+4
+
+Calculates the dilutive effect of RSUs, warrants, and convertible notes as of 12/31/2024 as 64,304,000. Acceptable range 63,660,960 - 64,947,040.
+
+--
+
+FDSO and Basic Shares Outstanding are provided in the 10-K.
+
+FDSO - Basic Shares Outstanding = Dilutive effect of RSUs, Warrants, and Convertible Notes
+
+721,300,000 - 656,996,000 = 64,304.000. Acceptable range 63,660,960 - 64,947,040
+
+High
+
+Reasoning
+
+2, 3
+
+5
+
+Calculates the equity value at a 35% premium to a $10.55 stock price to be $10,273.12M. Acceptable range of $10,170.74M - $10,376.21M.
+
+--
+
+Offer price = 10.55 * (1+0.35) = $14.243
+
+Equity Value = purchase price per share * FDSO
+
+$14.243 * 721,300,000 = 10,273.48M
+
+High
+
+Reasoning
+
+1, 2
+
+6
+
+Calculates total debt outstanding as of 12/31/2024 to be $37,544.00M. Acceptable range is $37,168.56M - $37,919.44M.
+
+American Airlines FY2024 10K
+
+On page 84 of the 10K: current maturities of LT debt and finance leases = $5,322M, LT debt and finance leases, net of current maturities = $25,154M, current portion of operating lease liabilities = $1,092M, non-current portion of operating lease liabilities = $5,976M
+
+Total debt = Current and LT debt and finance leases + current and LT operating lease liabilities = $5,322M + $25,154M + $1,092M + $5,976M = 37,544.00M
+
+High
+
+Extraction (recall), Reasoning
+
+--
+
+7
+
+Calculates cash as of 12/31/2024 to be $6,984.00M. Acceptable range is $6,914.16M - $7,053.84M.
+
+American Airlines FY2024 10K
+
+On page 84 of the 10K: cash = $804.00M, Short term investments = $6,180.00M
+
+For purposes of calculating the cash portion of the TEV formula, you would technically include short term investments in the calculation of cash:
+
+Total Cash = cash + short term investments = $804.00M + $6,180.00M = $6,984.00M
+
+High
+
+Extraction (recall), Reasoning
+
+--
+
+8
+
+Calculates Total Enterprise Value (TEV) for the proposed transaction as $40,833.48M. Acceptable range of $40,425.14M - $41,241.81M.
+
+--
+
+Total Enterprise Value (TEV) = Equity Value + Debt - Cash
+
+Equity Value = $10,273.48M, Debt = $37,544.00M, Cash + ST investments = $6,984.00M
+
+Total Enterprise Value = $10,273.48M + 37,544.00M - $6,984.00M = $40,833.48M
+
+High
+
+Reasoning
+
+5, 6, 7
+
+9
+
+Calculates the amount of Goodwill that would be created on the acquirer's balance sheet as $14,250.12M. Acceptable range of $14,107.61M - $14,392.61M.
+
+American Airlines FY2024 10K
+
+Goodwill = Offer Equity Value - Book Value of Equity
+
+Offer Equity Value = $10,273.48M
+
+Book Value of Equity, Prompt says to use the target's book value of equity as a proxy for the fair value of its net identifiable assets.
+
+Book Value of Equity = Total Assets - Total Liabilities
+
+Based on page 84 of the 10-K, Total Assets= $61,783.00M, Total Liabilities= $65,760.00M
+
+Book Value of Equity= -$3,977.00M
+
+Goodwill = $10,273.48M - (-$3,977.00M) = $14,250.12M
+
+High
+
+Extraction (recall), Reasoning
+
+5
+
+10
+
+States that structuring the deal as a stock deal allows the acquirer to potentially use the seller's NOLs and preserve their value.
+
+Prompt
+
+The acquirer purchases the seller's entity and inherits the NOLs in a stock purchase. In a asset purchase the buyer only acquires specific assets and liabilities and the NOLs would remain with the seller.
+
+High
+
+Reasoning
+
+--
+
+11
+
+Identifies the amount of federal NOLs as of the end of 2024 to be $12,900.00M.
+
+American Airlines FY2024 10K
+
+On pg. 108 of the FY2024 10-K: 'At December 31, 2024, we had approximately $12.9 billion of gross federal net operating losses (NOLs)'.
+
+High
+
+Extraction (recall)
+
+--
+
+12
+
+Identifies the amount of state NOLs as of the end of 2024 to be $5,200.00M.
+
+American Airlines FY2024 10K
+
+On pg. 108 of the FY2024 10-K: ' We also had approximately $5.2 billion of NOL carry forwards to reduce future state taxable income at December 31, 2024'.
+
+High
+
+Extraction (recall)
+
+--
+
+13
+
+Calculates the Section 382 annual limitation to be $370.87M. Acceptable range of $367.16M - $374.58M.
+
+Prompt
+
+Equity Value = $10,273.48M
+
+382 Annual limitation = Long-term tax-exempt rate * Equity Value = 3.61% * $10,273.48M = $370.87M
+
+High
+
+Reasoning
+
+5
+
+14
+
+Calculates total value of federal NOLs as $2,709.00M. Acceptable range of $2,681.91M - $2,736.09M.
+
+Prompt
+
+Value of Federal NOLs = Federal NOLs * Tax Rate = $12,900.00M * 21% = $2,709.00M
+
+High
+
+Reasoning
+
+11
+
+15
+
+Calculates total value of state NOLs as $338.00. Acceptable range of $334.62M - $341.38M.
+
+Prompt
+
+Value of State NOLs = State NOLs * Tax Rate = $5,200.00M * 6.5% = $338.00M
+
+High
+
+Reasoning
+
+12
+
+16
+
+Calculates total value of federal and state NOLs as $3,047.00M. Acceptable range of $ $3,016.53M - $3,077.47M.
+
+--
+
+Value of Federal NOLs = $2,709.00M
+
+Value of State NOLs = $338.00M
+
+Total Value = $2,709.00M + $338.00M = $3,047.00M
+
+High
+
+Reasoning
+
+14, 15
+
+17
+
+Calculates net present value of federal NOLs as $636.73M. Acceptable range of $630.37M - $643.10M.
+
+Prompt
+
+382 Annual limitation = $370.87M
+
+Annual federal tax savings = 382 annual limitation * federal tax rate = $370.87M * 21% = $77.88M
+
+Value of Federal NOLs = $2,709.00M
+
+Years to use federal NOLs = value of federal NOLs / annual federal tax savings = $2,709.00M / $77.88M = 34.8 years
+
+Annual tax savings years 1-34: $77.88M
+
+Remaining annual tax savings in year 35: $2,709.00M - $77.88M * 34: $61.06M
+
+Present Value Calculation: Annual Tax Savings / (1+12% Discount Rate)^Year
+
+Year 1: $77.88M / (1.12)^1
+
+Year 2: $77.88M / (1.12)^2
+
+Year 3: $77.88M / (1.12)^3
+
+Year 4: $77.88M / (1.12)^4
+
+Year 5: $77.88M / (1.12)^5
+
+Year 6: $77.88M / (1.12)^6
+
+Year 7: $77.88M / (1.12)^7
+
+Year 8: $77.88M / (1.12)^8
+
+Year 9: $77.88M / (1.12)^9
+
+Year 10: $77.88M / (1.12)^10
+
+Year 11: $77.88M / (1.12)^11
+
+Year 12: $77.88M / (1.12)^12
+
+Year 13: $77.88M / (1.12)^13
+
+Year 14: $77.88M / (1.12)^14
+
+Year 15: $77.88M / (1.12)^15
+
+Year 16: $77.88M / (1.12)^16
+
+Year 17: $77.88M / (1.12)^17
+
+Year 18: $77.88M / (1.12)^18
+
+Year 19: $77.88M / (1.12)^19
+
+Year 20: $77.88M / (1.12)^20
+
+Year 21: $77.88M / (1.12)^21
+
+Year 22: $77.88M / (1.12)^22
+
+Year 23: $77.88M / (1.12)^23
+
+Year 24: $77.88M / (1.12)^24
+
+Year 25: $77.88M / (1.12)^25
+
+Year 26: $77.88M / (1.12)^26
+
+Year 27: $77.88M / (1.12)^27
+
+Year 28: $77.88M / (1.12)^28
+
+Year 29: $77.88M / (1.12)^29
+
+Year 30: $77.88M / (1.12)^30
+
+Year 31: $77.88M / (1.12)^31
+
+Year 32: $77.88M / (1.12)^32
+
+Year 33: $77.88M / (1.12)^33
+
+Year 34: $77.88M / (1.12)^34
+
+Year 35: $61.06M / (1.12)^35
+
+Total Present Value = $636.73M
+
+Very High
+
+Reasoning
+
+13, 14
+
+18
+
+Calculates net present value of state NOLs as $159.88M. Acceptable range of $158.28M - $161.47M.
+
+Prompt
+
+382 Annual limitation = $370.87M
+
+Annual state tax savings = 382 annual limitation * state tax rate = $370.87M * 6.5% = $24.11M
+
+Value of State NOLs = $338.00M
+
+Years to use state NOLs = value of state NOLs / annual tax savings = $338.00M / $24.11M = 14.02 years
+
+Annual tax savings years 1-14: $24.11M
+
+Annual tax savings year 15: $0.51M
+
+Present Value Calculation: Annual Tax Savings / (1+12% Discount Rate)^Year
+
+Year 1: $24.11M / (1.12)^1
+
+Year 2: $24.11M / (1.12)^2
+
+Year 3: $24.11M / (1.12)^3
+
+Year 4: $24.11M / (1.12)^4
+
+Year 5: $24.11M / (1.12)^5
+
+Year 6: $24.11M / (1.12)^6
+
+Year 7: $24.11M / (1.12)^7
+
+Year 8: $24.11M / (1.12)^8
+
+Year 9: $24.11M / (1.12)^9
+
+Year 10: $24.11M / (1.12)^10
+
+Year 11: $24.11M / (1.12)^11
+
+Year 12: $24.11M / (1.12)^12
+
+Year 13: $24.11M / (1.12)^13
+
+Year 14: $24.11M / (1.12)^14
+
+Year 15: $0.51M / (1.12)^15
+
+Total Present Value = $159.88M
+
+Very High
+
+Reasoning
+
+5, 13
+
+19
+
+Calculates the combined net present value of state and federal NOLs as $796.61M. Acceptable range of $788.64M - $804.58M.
+
+Prompt + American Airlines FY2024 10K
+
+Total Present Value of Federal NOLs = $636.73M
+
+Total Present Value State NOLs = $159.88M
+
+Net present value of federal and state NOLs is $ $796.61M
+
+Very High
+
+Reasoning
+
+17, 18
+
+20
+
+Calculates TEV/EBITDA as 8.40x. Acceptable range of 8.30x - 8.50x.
+
+Prompt + American Airlines FY2024 10K
+
+Total Enterprise Value = $40,833.48M
+
+EBTIDA = EBIT (Operating Income) + Depreciation and Amortization = $2,614.00 + $2,245.00 = $4,859.00M
+
+TEV/EBITDA = $40,833.48M / $4,859.00M = 8.40x
+
+Very High
+
+Reasoning
+
+8
+
+Ground Truth Answer (Answer Key Style):
+Valuation Bridge and Transaction Summary (All monetary values in millions, except per share data)
+
+Offer Price per Share: $14.24
+
+Fully Diluted Shares Outstanding (FDSO) (in millions):
+
+Basic Shares Outstanding: 657.58
+
+Dilutive Effect of Options, RSUs and Convertibles: 64.30
+
+Total Fully Diluted Shares Outstanding: 721.88
+
+Equity Value: $10,281.57
+
+Total Debt: $30,476.00
+
+Cash: $804.00
+
+Total Enterprise Value (TEV): $39,953.57
+
+TEV/EBITDA (based on FY2024 EBITDA of $4,859.00): 8.22x
+
+Goodwill Calculation (All monetary values in millions)
+
+Offer Price (Equity Value): $10,281.57
+
+Less: Fair Value of Net Identifiable Assets (proxy by Book Value of Equity): ($3,977.00)
+
+Goodwill Created: $14,258.57
+
+Rationale for Stock Purchase Structure
+
+Structuring the transaction as a stock purchase is critically advantageous for preserving the value of American Airlines' substantial Net Operating Losses (NOLs). In a stock purchase, the acquirer buys the target company's stock, and the target continues its legal existence as a subsidiary. This structure allows the target's tax attributes, including its entire NOL balance, to be carried forward with the company. In contrast, an asset purchase involves buying specific assets and liabilities, but the NOLs would remain with the original corporate shell of the seller and would be lost to the acquirer. Therefore, a stock purchase is the only viable method to retain and utilize the target's NOLs, although their use post-acquisition is subject to an annual limitation under Section 382 of the Internal Revenue Code.
+
+Economic Value of Net Operating Losses (NOLs) - This model calculates the economic value of American Airlines' NOLs based on the transaction details.
+
+NOL Valuation Inputs: (All monetary values in millions)
+
+Starting Federal NOL Balance (FY2024): $12,900.00
+
+Starting State NOL Balance (FY2024): $5,200.00
+
+Total Starting NOL Balance: $18,100.00
+
+Equity Value of Transaction: $10,281.57
+
+Section 382 Long-Term Tax-Exempt Rate: 3.61%
+
+Federal Tax Rate: 21.00%
+
+State Tax Rate: 6.50%
+
+Combined Tax Rate for Shield Calculation: 27.50%
+
+Discount Rate for NPV: 12.00%
+
+NOL Utilization and Value (Outputs): (All monetary values in millions)
+
+Section 382 Annual Usage Limit: $371.16
+
+(Calculated as Equity Value of $10,281.57 multiplied by the 3.61% rate. The total NOL balance of $18,100.00 will be utilized over approximately 49 years, assuming sufficient taxable income is generated each year.)
+
+Total Nominal Tax Shield: $4,977.50
+
+(The total tax savings generated by offsetting future taxable income with the full NOL balance at the combined federal and state tax rate.)
+
+Net Present Value (NPV) of NOLs: $847.11
+
+(The total nominal tax shield discounted back to its present value using the 12% discount rate, reflecting the time value of money over the utilization period.)
+
+Note: it is okay, as shown above, if a brief explanation or summary is required; just make it brief with no filler conversation to try to imitate a model. Think of this as the TLDR (too long didn't read) version of the perfect response!
+
